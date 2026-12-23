@@ -2,8 +2,8 @@
 ARG BALENA_ARCH=%%BALENA_ARCH%%
 
 # https://github.com/klutchell/balena-tailscale
-FROM bh.cr/gh_klutchell/tailscale-amd64/0595396c43268be35891a567919f5cd3:1.106.7-rev2 AS balena-tailscale-amd64
-FROM bh.cr/gh_klutchell/tailscale-aarch64/cee86401a86cedb9a157e60eaeafb51c:1.106.7-rev2 AS balena-tailscale-aarch64
+FROM bh.cr/gh_klutchell/tailscale-amd64/b2790c7148dfc11e493704293a423052:1.106.7-rev3 AS balena-tailscale-amd64
+FROM bh.cr/gh_klutchell/tailscale-aarch64/8c8602301ef56ac7b1524967ebaa32fd:1.106.7-rev3 AS balena-tailscale-aarch64
 
 # hadolint ignore=DL3006
 FROM balena-tailscale-${BALENA_ARCH}
